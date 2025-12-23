@@ -9,6 +9,15 @@ Welcome to the snaily wiki!
 - `fix`: 修正系
 - `refactor`: リファクタ
 
+### Commit & Branch prefix
+
+- `docs`: ドキュメント整備
+- `feat`: 機能追加
+- `fix`: 修正
+- `refactor`: リファクタリング
+- `deps`: 依存関係の修正
+- `chore`: その他
+
 ## コーディング規約
 
 - コンポーネントは `function` を使うこと
