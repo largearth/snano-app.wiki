@@ -11,10 +11,20 @@ Welcome to the snaily wiki!
 
 ## コーディング規約
 
-- コンポーネントはfunctionを使うこと
+- コンポーネントは `function` を使うこと
 ```tsx
 function Component() {
   return <div>Sample</div>
 }
+
+export { Component }
 ``` 
-- 関数は `const fn = () => {}` を使うこと
+
+- 関数は `const` を使うこと
+```ts
+const sum = (a: number, b: number): number => {
+  return a + b;
+}
+
+export { sum }
+``` 
