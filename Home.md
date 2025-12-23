@@ -28,3 +28,5 @@ const sum = (a: number, b: number): number => {
 
 export { sum }
 ``` 
+- モジュールのエクスポートは原則 `export { sample }` を使用すること
+  - Next.jsの App Router において、app/ 配下では export default function を使うこと。（Next.jsのドキュメントに遵守）
