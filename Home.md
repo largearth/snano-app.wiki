@@ -1,6 +1,6 @@
 Welcome to the snaily wiki!
 
-## issue prefix
+## Issues prefix
 
 - docs: ドキュメント整備
 - feat: 機能追加
