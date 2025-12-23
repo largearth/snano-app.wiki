@@ -11,5 +11,10 @@ Welcome to the snaily wiki!
 
 ## コーディング規約
 
-- コンポーネントは `function Component() {}` を使うこと
+- コンポーネントはfunctionを使うこと
+```tsx
+function Component() {
+  return <div>Sample</div>
+}
+``` 
 - 関数は `const fn = () => {}` を使うこと
