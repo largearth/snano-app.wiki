@@ -25,8 +25,6 @@ Welcome to the snaily wiki!
   function Component() {
     return <div>Sample</div>
   }
-
-  export { Component }
   ``` 
 
 - 関数は `const` を使うこと
@@ -34,8 +32,6 @@ Welcome to the snaily wiki!
   const sum = (a: number, b: number): number => {
     return a + b;
   }
-
-  export { sum }
   ``` 
 - モジュールのエクスポートは原則 `export { sample }` を使用すること
   - Next.jsの App Router において、app/ 配下では export default function を使うこと。（Next.jsのドキュメントに遵守）
